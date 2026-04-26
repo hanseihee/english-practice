@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAFAF9;
+  --surface: #FFFFFF;
+  --border: #E7E5E4;
+  --ink: #1C1917;
+  --ink-soft: #57534E;
+  --ink-muted: #A8A29E;
+  --accent: #4F46E5;
+  --accent-soft: #EEF2FF;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  letter-spacing: -0.011em;
+}
+
+body {
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background: #C7D2FE;
+  color: #1E1B4B;
+}
+
+.font-display {
+  letter-spacing: -0.025em;
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(28,25,23,0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(28,25,23,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.fade-mask-b {
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent);
+  mask-image: linear-gradient(to bottom, black 70%, transparent);
+}
+
+.scroll-shadow {
+  background:
+    linear-gradient(white 30%, transparent),
+    linear-gradient(transparent, white 70%) bottom,
+    radial-gradient(at top, rgba(0,0,0,0.06), transparent 70%),
+    radial-gradient(at bottom, rgba(0,0,0,0.06), transparent 70%) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 24px, 100% 24px, 100% 12px, 100% 12px;
+  background-attachment: local, local, scroll, scroll;
+}
